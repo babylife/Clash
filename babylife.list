@@ -19,8 +19,8 @@ DOMAIN-SUFFIX,sharefile.com
 DOMAIN-SUFFIX,carlstalhood.com
 DOMAIN-SUFFIX,kubady2.com
 #Linkedin
-DOMAIN-SUFFIX,licdn.com
-DOMAIN-SUFFIX,linkedin.com
+#DOMAIN-SUFFIX,licdn.com
+#DOMAIN-SUFFIX,linkedin.com
 #IT
 DOMAIN-SUFFIX,channele2e.com
 DOMAIN-SUFFIX,thelayoff.com
